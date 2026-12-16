@@ -37,8 +37,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col bg-white text-slate-900 selection:bg-emerald-200 selection:text-emerald-950">
         {children}
         <Script
-          src="http://localhost:3000/t.js"
-          data-site="tz_OHotMMaY5aLiS9"
+          src="https://track-zen-three.vercel.app/t.js"
+          data-site="tz_0wKoDjI0rEblBn"
           strategy="beforeInteractive"
           defer
         />
